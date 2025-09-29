@@ -134,5 +134,4 @@ class FormatterTest {
 
         assertDoesNotThrow(() -> formatter.format(inXml));
     }
-
 }

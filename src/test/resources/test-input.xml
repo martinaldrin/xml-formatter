@@ -36,6 +36,21 @@ http://www.mulesoft.org/schema/mule/api-platform-gw http://www.mulesoft.org/sche
     <!--Here's a comment block with unaligned block start/end.
     Make sure they have correct indentation after format.-->
 
+    <!--
+    <flow name="post:uri-5:application/json:api-config">
+        <flow-ref name="some-flow-2" doc:name="some-flow-2" />
+    </flow>
+    <flow name="post:uri-2:application/json:api-config">
+        <flow-ref name="some-flow-3" doc:name="some-flow-3" />
+    </flow>
+    <flow name="post:uri-4:application/json:api-config">
+        <flow-ref name="some-flow-4" doc:name="some-flow-4" />
+    </flow>
+    <flow name="post:uri-3:application/json:api-config">
+        <flow-ref name="some-flow-5" doc:name="some-flow-5" />
+    </flow>
+    -->
+
     <api-platform-gw:api apiName="${api-v2.name}" version="${api-v2.version}" flowRef="api-v2-main" create="true" apikitRef='api-v2-config' doc:name="API Autodiscovery"/>
     <flow name="api-v2-main">
         <http:listener config-ref="api-httpsListenerConfig" path="/api/v2/*" doc:name="HTTP" />
